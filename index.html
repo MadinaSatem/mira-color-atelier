@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MIRA Color Atelier | Калькулятор окрашивания</title>
+  <meta name="description" content="Предварительный расчёт стоимости окрашивания волос в MIRA Color Atelier, Москва.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div class="brand">MIRA<small>COLOR ATELIER</small></div>
+    <div class="top-note">PRIVATE COLORIST · МОСКВА</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <div class="eyebrow">PERSONAL COLOR EXPERIENCE</div>
+        <h1>Цвет, который<br>подчёркивает вас.</h1>
+        <p>Подберите технику окрашивания, укажите параметры волос и получите предварительную стоимость процедуры. Уход и защита волос уже включены в работу мастера.</p>
+      </div>
+      <img class="hero-img" src="assets/images/web/hero/hero.webp" width="960" height="1050" alt="" fetchpriority="high">
+    </section>
+
+    <form class="wrap" id="calculator">
+      <section class="section">
+        <div class="section-head"><h2 id="technique-title">Выберите технику</h2><span class="num">01 / TECHNIQUE</span></div>
+        <div class="tech-layout">
+          <div class="tech-list" id="technique" role="radiogroup" aria-labelledby="technique-title"></div>
+          <figure class="photo">
+            <img id="tech-photo" width="960" height="960" alt="">
+            <figcaption><span id="photo-name"></span><span id="photo-note"></span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><h2>Параметры волос</h2><span class="num">02 / HAIR DETAILS</span></div>
+        <div class="fields">
+          <div>
+            <h3 id="length-title">Длина волос</h3>
+            <div class="choices" id="length" role="radiogroup" aria-labelledby="length-title"></div>
+          </div>
+          <div>
+            <h3 id="density-title">Густота волос</h3>
+            <div class="choices" id="density" role="radiogroup" aria-labelledby="density-title"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head"><h2>Исходный цвет</h2><span class="num">03 / CURRENT COLOR</span></div>
+        <div class="fields">
+          <div>
+            <h3 id="color-title">Какой оттенок сейчас?</h3>
+            <div class="swatches" id="color" role="radiogroup" aria-labelledby="color-title"></div>
+          </div>
+          <div>
+            <h3 id="history-title">История окрашивания</h3>
+            <div class="choices" id="history" role="radiogroup" aria-labelledby="history-title"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="result" aria-label="Расчёт и заявка">
+        <div>
+          <h2 class="label">Предварительная стоимость</h2>
+          <output class="price" id="price"></output>
+          <dl class="breakdown" id="breakdown"></dl>
+          <p>Профессиональный уход и защита волос уже включены. Окончательную цену мастер подтверждает после консультации и оценки состояния волос.</p>
+        </div>
+        <div class="request">
+          <label class="label" for="request-text">Заявка для мастера</label>
+          <textarea id="request-text" rows="8" readonly></textarea>
+          <a class="primary" id="send" target="_blank" rel="noopener">Отправить заявку мастеру</a>
+          <button class="secondary" id="copy" type="button">Скопировать заявку</button>
+          <div class="chat-links" id="chat-links" hidden></div>
+          <p id="request-status" role="status"></p>
+        </div>
+      </section>
+      <noscript><p>Для расчёта стоимости включите JavaScript в браузере.</p></noscript>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <strong>MIRA COLOR ATELIER</strong>
+    <span id="footer-contact">Запись и консультация</span>
+  </footer>
+</div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
